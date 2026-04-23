@@ -1,0 +1,155 @@
+#bg-celulares {
+    background-color: #444444;
+}
+
+#celulares {
+    background-color: #15191b;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.item {
+    background-color: #eeeeee;
+    border-radius: 16px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    max-width: 250px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    flex: 1 1 250px;
+
+    img {
+        padding: 10px;
+    }
+}
+
+  .item.show {
+    display: flex; /* Mostra os itens filtrados */
+  }
+
+.item-info {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    height: auto;
+    p {
+        font-size: 1.5em;
+        margin: 0;
+    }
+    
+    h5 {
+        font-weight: bold;
+        font-size: 2.5em;
+        margin: 0;
+    }
+    form {
+        width: 100%;
+        padding: 0;
+    }
+    form button {
+        width: 100%;
+        font-family: 'poppins';
+        background-color: #5639F7;
+    }
+    form button:hover {
+        background-color: #2d0ce4;
+        color: #ffffff;
+    }
+}
+
+#item-btn {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    
+}
+
+#sidebar {
+    margin: auto;
+    height: 100%;
+    padding: 20px;
+
+    aside {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        
+        h6 {
+            font-weight: 700;
+            text-align: center;
+            color: white;
+        }
+        
+        hr {
+            width: 100%;
+        }
+        
+        span {
+            max-height: max-content;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            margin-bottom: 10px;
+
+            img {
+                margin-right: 20px;
+                height: 40px;
+            }
+        }
+
+        button {
+            max-height: max-content;
+            background-color: #444444;
+            border: none;
+            cursor: pointer;
+            font-family: 'poppins';
+            font-size: 1em;
+            color: #fafafa;
+            padding: 0;
+            height: auto;
+            transition: all 0.5s;
+            &:hover {
+                color: #5639F7;
+            }
+        }
+
+        #botao-filtro {
+            font-family: 'poppins';
+            width: 100%;
+            background-color: #5639F7;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            &:hover {
+                background-color: #2d0ce4;
+            }
+            
+        }
+    }
+
+
+    a {
+        color: #fafafa;
+    }
+
+    ul li {
+        list-style: circle;
+        color: #fafafa;
+    }
+}

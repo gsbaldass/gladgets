@@ -1,0 +1,17 @@
+CREATE TABLE usuario (
+	id INT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+	nomeUsuario VARCHAR(200) NOT NULL,
+	loginUsuario VARCHAR(60) NOT NULL UNIQUE,
+	senha VARCHAR(32) NOT NULL,
+	dataCriacao TIMESTAMP NOT NULL DEFAULT NOW(),
+	dataAlteracao TIMESTAMP NOT null
+);
+
+CREATE TABLE compra (
+	idCompra INT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+	nomeCompra VARCHAR(100) NOT NULL,
+	dataCriacao TIMESTAMP NOT NULL DEFAULT NOW(),
+	dataAlteracao TIMESTAMP NOT NULL,
+	loginUsuario VARCHAR(60),
+	FOREIGN KEY (loginUsuario) REFERENCES usuarios(loginUsuario)
+	);
